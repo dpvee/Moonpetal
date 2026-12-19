@@ -1,0 +1,10 @@
+{
+  "name": "Moonpetal \u2014 your little world",
+  "short_name": "Moonpetal",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#160f25",
+  "theme_color": "#21142f",
+  "description": "A private little garden for everyday wellbeing.",
+  "icons": [{"src":"small.png","type":"image/png","sizes":"192x192"},{"src":"icon.png","type":"image/png","sizes":"512x512"}]
+}
